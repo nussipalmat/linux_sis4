@@ -1,0 +1,38 @@
+130  mkdir ~/nginx-demo
+  131  cd ~/nginx-demo
+  132  echo '<h1>Hello from Almat’s Docker Image!</h1>' > index.html
+  133  nano Dockerfile
+  134  docker build -t nussipalmat/nginx-demo:latest .
+  135  sudo docker build -t nussipalmat/nginx-demo:latest .
+  136  docker images
+  137  sudo docker images
+  138  history tail
+  139  history -tail
+  140  history 
+  141  sudo docker ps
+  142  sudo docker stop nginx-demo
+  143  sudo docker rm nginx-demo
+  144  sudo nano /etc/systemd/system/nginx-demo.service
+  145  sudo systemctl daemon-reload
+  146  sudo systemctl enable nginx-demo
+  147  sudo systemctl start nginx-demo
+  148  sudo systemctl status nginx-demo
+  149  sudo docker stop nginx-demo
+  150  sudo systemctl status nginx-demo
+  151  sudo nano /usr/local/bin/log_sysinfo.sh
+  152  sudo chmod +x /usr/local/bin/log_sysinfo.sh
+  153  sudo /usr/local/bin/log_sysinfo.sh
+  154  cat /var/log/sysinfo.log
+  155  sudo nano /usr/local/bin/check_container.sh
+  156  sudo chmod +x /usr/local/bin/check_container.sh
+  157  sudo /usr/local/bin/check_container.sh
+  158  cat /var/log/container_check.log
+  159  sudo crontab -e
+  160  sudo apt update
+  161  sudo apt install -y cron
+  162  sudo systemctl enable cron
+  163  sudo systemctl start cron
+  164  sudo systemctl status cron
+  165  sudo crontab -e
+  166  sudo crontab -l
+  167  history
